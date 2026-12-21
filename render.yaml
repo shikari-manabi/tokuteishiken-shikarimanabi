@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: on-thi-tokutei
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
